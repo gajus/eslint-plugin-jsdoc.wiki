@@ -11,8 +11,6 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 
 ## Equivalents for `valid-jsdoc` features
 
-INCOMPLETE
-
 |Number|Feature from [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc#rule-details) rule|Replacement within `eslint-plugin-jsdoc` or tracking issue|Notes
 |--|--|--|--|
 |1|"missing return tag: `@return` or `@returns`" | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
@@ -27,19 +25,16 @@ INCOMPLETE
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
-`@returns`:
-
-- "`@constructor` tag allows missing `@returns` tag" (#1 above)
-- "class constructor allows missing `@returns` tag" (#1 above)
-- "`@override` tag allows missing ... `@returns` tags" (#1 above)
-- "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) - Supported automatically in [require-returns-check](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
-
-`@param` tag:
-- "`@override` tag allows missing `@param` ... tags" (#5 above) - Supported with [settings.jsdoc.allowOverrideWithoutParam](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
+|Tag|Behavior|`eslint-plugin-jsdoc` equivalent or tracking issue|
+|--|--|--|
+`@returns` | "`@constructor` tag allows missing `@returns` tag" (#1 above) |
+`@returns` | "class constructor allows missing `@returns` tag" (#1 above) | 
+`@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | 
+`@returns` | "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) | Supported automatically in [require-returns-check](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
+`@param` | "`@override` tag allows missing `@param` ... tags" (#5 above) | 
+ - Supported with [settings.jsdoc.allowOverrideWithoutParam](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
 
 Finally, this large rule had a number of options we ought to reimplement:
-
-INCOMPLETE
 
 |Option|Accepted types|Replacement within `eslint-plugin-jsdoc` or tracking issue|
 |--|--|--|
