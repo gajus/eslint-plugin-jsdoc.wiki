@@ -6,7 +6,7 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 |--|--|
 |"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | [jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)
 |"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | [#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)
-|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also table below
+|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also tables below
 |"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | [#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (not a replacement, but we must reimplement)
 
 ## Equivalents for `valid-jsdoc` features
@@ -41,7 +41,7 @@ Finally, this large rule had a number of options we ought to reimplement:
 
 INCOMPLETE
 
-|Option|Accepted types|Replacement or tracking issue|
+|Option|Accepted types|Replacement within `eslint-plugin-jsdoc` or tracking issue|
 |--|--|--|
 |"prefer"|object (item to replace keyed to replacement)| 
 |"preferType"|object (item to replace keyed to replacement)|
