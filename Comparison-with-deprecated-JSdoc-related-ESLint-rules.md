@@ -32,10 +32,10 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 - "`@constructor` tag allows missing `@returns` tag" (#1 above)
 - "class constructor allows missing `@returns` tag" (#1 above)
 - "`@override` tag allows missing ... `@returns` tags" (#1 above)
-- "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above)
+- "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) - Supported automatically in [require-returns-check](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
 
 `@param` tag:
-- "`@override` tag allows missing `@param` ... tags" (#5 above)
+- "`@override` tag allows missing `@param` ... tags" (#5 above) - Supported with [settings.jsdoc.allowOverrideWithoutParam](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
 
 Finally, this large rule had a number of options we ought to reimplement:
 
