@@ -13,8 +13,8 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 
 INCOMPLETE
 
-|Number|Feature from [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc#rule-details) rule|Replacement within `eslint-plugin-jsdoc` or issue|
-|--|--|--|
+|Number|Feature from [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc#rule-details) rule|Replacement within `eslint-plugin-jsdoc` or issue|Notes
+|--|--|--|--|
 |1|"missing return tag: `@return` or `@returns`" |
 |2|"missing ... return type" |
 |3|"missing ... return description" |
@@ -22,8 +22,8 @@ INCOMPLETE
 |5|"missing parameter ... type" |
 |6|"missing parameter ... description" |
 |7|"inconsistent order of parameter names in a comment compared to the function or method" |
-|8|"syntax error" |
-|9| Requiring `return` statement upon use of `@return(s)` tag (note: behavior only referenced in documentation code comment) | 
+|8|"syntax error" | | We may need to examine source
+|9| Requiring `return` statement upon use of `@return(s)` tag | | Behavior only referenced in documentation code comment 
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
