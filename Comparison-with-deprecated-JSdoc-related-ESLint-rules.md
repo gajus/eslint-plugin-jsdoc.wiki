@@ -18,10 +18,10 @@ INCOMPLETE
 |1|"missing return tag: `@return` or `@returns`" | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |2|"missing ... return type" | [`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
 |3|"missing ... return description" | [`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
-|4| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior only referenced in documentation code comment 
-|5|"missing parameter tag: `@arg`, `@argument`, or `@param`" |
-|6|"missing parameter ... type" |
-|7|"missing parameter ... description" |
+|4| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior not in feature summary but was referenced in documentation code comment 
+|5|"missing parameter tag: `@arg`, `@argument`, or `@param`" | [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param)
+|6|"missing parameter ... type" | [`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
+|7|"missing parameter ... description" | [`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |8|"inconsistent order of parameter names in a comment compared to the function or method" |
 |9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | We may need to examine source to see other implications
 
@@ -45,12 +45,12 @@ INCOMPLETE
 |--|--|--|
 |"prefer"|object (item to replace keyed to replacement)| 
 |"preferType"|object (item to replace keyed to replacement)|
-|"requireReturn"|boolean|
-|"requireReturnType"|boolean|
+|"requireReturn"|boolean|[`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
+|"requireReturnType"|boolean|[`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
 |"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription` is more flexible and powerful.
-|"requireParamDescription"|boolean|
-|"requireReturnDescription"|boolean|
-|"requireParamType"|boolean|
+|"requireParamDescription"|boolean|[`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
+|"requireReturnDescription"|boolean|[`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
+|"requireParamType"|boolean|[`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
 
 <!--
     "prefer" enforces consistent documentation tags specified by an object whose properties mean instead of key use value (for example, "return": "returns" means instead of @return use @returns)
