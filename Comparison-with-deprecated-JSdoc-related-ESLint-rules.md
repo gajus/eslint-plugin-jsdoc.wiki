@@ -29,13 +29,13 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 
 `@returns`:
 
-- `@constructor` tag allows missing `@returns` tag (#1 above)
-- class constructor allows missing `@returns` tag (#1 above)
-- `@override` tag allows missing ... `@returns` tags (#1 above)
-- `@abstract` tag allows `@returns` tag without `return` statement (#4 above)
+- "`@constructor` tag allows missing `@returns` tag" (#1 above)
+- "class constructor allows missing `@returns` tag" (#1 above)
+- "`@override` tag allows missing ... `@returns` tags" (#1 above)
+- "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above)
 
 `@param` tag:
-- `@override` tag allows missing `@param` ... tags (#5 above)
+- "`@override` tag allows missing `@param` ... tags" (#5 above)
 
 Finally, this large rule had a number of options we ought to reimplement:
 
