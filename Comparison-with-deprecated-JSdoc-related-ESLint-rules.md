@@ -23,7 +23,7 @@ INCOMPLETE
 |6|"missing parameter ... type" | [`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
 |7|"missing parameter ... description" | [`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |8|"inconsistent order of parameter names in a comment compared to the function or method" | [`check-param-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-param-names)
-|9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | We may need to examine source to see other implications
+|9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | We should examine source to see other implications
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
