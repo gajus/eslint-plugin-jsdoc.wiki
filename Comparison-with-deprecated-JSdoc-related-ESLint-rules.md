@@ -1,0 +1,66 @@
+ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-jsdoc as a replacement: https://eslint.org/blog/2018/11/jsdoc-end-of-life
+
+## JSDoc features deprecated by ESLint
+
+| Deprecated JSDoc component | `eslint-plugin-jsdoc` replacement or tracking issue |
+|--|--|
+|"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | [jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)
+|"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | [#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)
+|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also table below
+|"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | [#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (not a replacement, but we must reimplement)
+
+## Equivalents for `valid-jsdoc` features
+
+INCOMPLETE
+
+|Number|Feature from [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc#rule-details) rule|Replacement within `eslint-plugin-jsdoc` or issue|
+|--|--|--|
+|1|"missing return tag: `@return` or `@returns`" |
+|2|"missing ... return type" |
+|3|"missing ... return description" |
+|4|"missing parameter tag: `@arg`, `@argument`, or `@param`" |
+|5|"missing parameter ... type" |
+|6|"missing parameter ... description" |
+|7|"inconsistent order of parameter names in a comment compared to the function or method" |
+|8|"syntax error" |
+|9| Requiring `return` statement upon use of `@return(s)` tag (note: behavior only referenced in documentation code comment) | 
+
+The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
+
+`@returns`:
+
+- `@constructor` tag allows missing `@returns` tag (#1 above)
+- class constructor allows missing `@returns` tag (#1 above)
+- `@override` tag allows missing ... `@returns` tags (#1 above)
+- `@abstract` tag allows `@returns` tag without `return` statement (#9 above)
+
+`@param` tag:
+- `@override` tag allows missing `@param` ... tags (#4 above)
+
+Finally, this large rule had a number of options we ought to reimplement:
+
+INCOMPLETE
+
+|Option|Accepted types|Replacement or tracking issue|
+|--|--|--|
+|"prefer"|object (item to replace keyed to replacement)| 
+|"preferType"|object (item to replace keyed to replacement)|
+|"requireReturn"|boolean|
+|"requireReturnType"|boolean|
+|"matchDescription"|string (regular expression)|
+|"requireParamDescription"|boolean|
+|"requireReturnDescription"|boolean|
+|"requireParamType"|boolean|
+
+<!--
+    "prefer" enforces consistent documentation tags specified by an object whose properties mean instead of key use value (for example, "return": "returns" means instead of @return use @returns)
+    "preferType" enforces consistent type strings specified by an object whose properties mean instead of key use value (for example, "object": "Object" means instead of object use Object)
+    "requireReturn" requires a return tag:
+        true (default) even if the function or method does not have a return statement (this option value does not apply to constructors)
+        false if and only if the function or method has a return statement or returns a value e.g. async function (this option value does apply to constructors)
+    "requireReturnType": false allows missing type in return tags
+    "matchDescription" specifies (as a string) a regular expression to match the description in each JSDoc comment (for example, ".+" requires a description; this option does not apply to descriptions in parameter or return tags)
+    "requireParamDescription": false allows missing description in parameter tags
+    "requireReturnDescription": false allows missing description in return tags
+    "requireParamType": false allows missing type in parameter tags
+-->
