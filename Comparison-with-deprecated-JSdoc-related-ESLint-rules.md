@@ -15,15 +15,15 @@ INCOMPLETE
 
 |Number|Feature from [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc#rule-details) rule|Replacement within `eslint-plugin-jsdoc` or issue|Notes
 |--|--|--|--|
-|1|"missing return tag: `@return` or `@returns`" |
-|2|"missing ... return type" |
-|3|"missing ... return description" |
+|1|"missing return tag: `@return` or `@returns`" | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
+|2|"missing ... return type" | [`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
+|3|"missing ... return description" | [`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
 |4|"missing parameter tag: `@arg`, `@argument`, or `@param`" |
 |5|"missing parameter ... type" |
 |6|"missing parameter ... description" |
 |7|"inconsistent order of parameter names in a comment compared to the function or method" |
 |8|"syntax error" | | We may need to examine source
-|9| Requiring `return` statement upon use of `@return(s)` tag | | Behavior only referenced in documentation code comment 
+|9| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior only referenced in documentation code comment 
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
