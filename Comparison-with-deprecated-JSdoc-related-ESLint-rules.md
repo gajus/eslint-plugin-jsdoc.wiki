@@ -27,9 +27,9 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 
 |Tag|Behavior|`eslint-plugin-jsdoc` equivalent or tracking issue|
 |--|--|--|
-`@returns` | "`@constructor` tag allows missing `@returns` tag" (#1 above) |
-`@returns` | "class constructor allows missing `@returns` tag" (#1 above) | 
-`@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | 
+`@returns` | "`@constructor` tag allows missing `@returns` tag" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+`@returns` | "class constructor allows missing `@returns` tag" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+`@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
 `@returns` | "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) | Supported automatically in [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
 `@param` | "`@override` tag allows missing `@param` ... tags" (#5 above) | Supported by [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param) with [`settings.jsdoc.allowOverrideWithoutParam`](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
 
@@ -38,10 +38,10 @@ Finally, this large rule had a number of options we ought to reimplement:
 |Option|Accepted types|Replacement within `eslint-plugin-jsdoc` or tracking issue|
 |--|--|--|
 |"prefer"|object (item to replace keyed to replacement)|[`check-tag-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-tag-names) with [`settings.jsdoc.tagNamePreference`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-settings-alias-preference)
-|"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) is only able to enforce one specific set of types, rather than arbitrary remapping of preferred types
+|"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) is only able to enforce one specific set of types, rather than arbitrary remapping of preferred types; [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
 |"requireReturn"|boolean|[`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |"requireReturnType"|boolean|[`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
-|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription` is more flexible and powerful.
+|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription` is more flexible and powerful. [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
 |"requireParamDescription"|boolean|[`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |"requireReturnDescription"|boolean|[`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
 |"requireParamType"|boolean|[`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
