@@ -18,12 +18,12 @@ INCOMPLETE
 |1|"missing return tag: `@return` or `@returns`" | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |2|"missing ... return type" | [`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
 |3|"missing ... return description" | [`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
-|4|"missing parameter tag: `@arg`, `@argument`, or `@param`" |
-|5|"missing parameter ... type" |
-|6|"missing parameter ... description" |
-|7|"inconsistent order of parameter names in a comment compared to the function or method" |
-|8|"syntax error" | | We may need to examine source
-|9| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior only referenced in documentation code comment 
+|4| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior only referenced in documentation code comment 
+|5|"missing parameter tag: `@arg`, `@argument`, or `@param`" |
+|6|"missing parameter ... type" |
+|7|"missing parameter ... description" |
+|8|"inconsistent order of parameter names in a comment compared to the function or method" |
+|9|"syntax error" | | We may need to examine source
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
@@ -32,10 +32,10 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 - `@constructor` tag allows missing `@returns` tag (#1 above)
 - class constructor allows missing `@returns` tag (#1 above)
 - `@override` tag allows missing ... `@returns` tags (#1 above)
-- `@abstract` tag allows `@returns` tag without `return` statement (#9 above)
+- `@abstract` tag allows `@returns` tag without `return` statement (#4 above)
 
 `@param` tag:
-- `@override` tag allows missing `@param` ... tags (#4 above)
+- `@override` tag allows missing `@param` ... tags (#5 above)
 
 Finally, this large rule had a number of options we ought to reimplement:
 
