@@ -22,7 +22,7 @@ INCOMPLETE
 |5|"missing parameter tag: `@arg`, `@argument`, or `@param`" | [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param)
 |6|"missing parameter ... type" | [`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
 |7|"missing parameter ... description" | [`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
-|8|"inconsistent order of parameter names in a comment compared to the function or method" |
+|8|"inconsistent order of parameter names in a comment compared to the function or method" | [`check-param-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-param-names)
 |9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | We may need to examine source to see other implications
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
@@ -43,8 +43,8 @@ INCOMPLETE
 
 |Option|Accepted types|Replacement within `eslint-plugin-jsdoc` or tracking issue|
 |--|--|--|
-|"prefer"|object (item to replace keyed to replacement)| 
-|"preferType"|object (item to replace keyed to replacement)|
+|"prefer"|object (item to replace keyed to replacement)|[`settings.jsdoc.tagNamePreference`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-settings-alias-preference)
+|"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) is only able to enforce one specific set of types, rather than arbitrary remapping of preferred types
 |"requireReturn"|boolean|[`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |"requireReturnType"|boolean|[`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
 |"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription` is more flexible and powerful.
