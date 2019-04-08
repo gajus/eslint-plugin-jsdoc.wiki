@@ -27,9 +27,9 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 
 |Tag|Behavior|`eslint-plugin-jsdoc` equivalent or tracking issue|
 |--|--|--|
-`@returns` | "`@constructor` tag allows missing `@returns` tag" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
-`@returns` | "class constructor allows missing `@returns` tag" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
-`@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+`@returns` | "`@constructor` tag allows missing `@returns` tag" (#1 above) | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns) (since [v4.8.1](https://github.com/gajus/eslint-plugin-jsdoc/releases/tag/v4.8.1))
+`@returns` | "class constructor allows missing `@returns` tag" (#1 above) | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns) (since [v4.8.1](https://github.com/gajus/eslint-plugin-jsdoc/releases/tag/v4.8.1))
+`@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns) (since [v4.8.1](https://github.com/gajus/eslint-plugin-jsdoc/releases/tag/v4.8.1))
 `@returns` | "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) | Supported automatically in [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
 `@param` | "`@override` tag allows missing `@param` ... tags" (#5 above) | Supported by [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param) with [`settings.jsdoc.allowOverrideWithoutParam`](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
 
