@@ -4,10 +4,10 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 
 | Deprecated JSDoc component | `eslint-plugin-jsdoc` replacement or tracking issue |
 |--|--|
-|"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | [jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)
-|"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | [#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)
-|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also tables below
-|"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | [#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (not a replacement, but we must reimplement)
+|"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | ~[jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)~ (complete)
+|"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | ~[#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)~ (complete)
+|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also tables below  (`preferType` remaining)
+|"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | ~[#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (to overcome its planned removal).~ Completed.
 
 ## Equivalents for `valid-jsdoc` features
 
@@ -21,7 +21,7 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 |6|"missing parameter ... type" | [`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
 |7|"missing parameter ... description" | [`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |8|"inconsistent order of parameter names in a comment compared to the function or method" | [`check-param-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-param-names)
-|9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | We should examine [source](https://github.com/eslint/eslint/blob/0fb5fd402334098dc44cbfbb8ab25919da04843d/lib/rules/valid-jsdoc.js) or [tests](https://github.com/eslint/eslint/blob/caeb223c4f7b0b6fe35e5348ae0df4c6446b5bed/tests/lib/rules/valid-jsdoc.js) to see other implications
+|9|"syntax error" | [`valid-types`](https://github.com/gajus/eslint-plugin-jsdoc#valid-types) | ~We should examine [source](https://github.com/eslint/eslint/blob/0fb5fd402334098dc44cbfbb8ab25919da04843d/lib/rules/valid-jsdoc.js) or [tests](https://github.com/eslint/eslint/blob/caeb223c4f7b0b6fe35e5348ae0df4c6446b5bed/tests/lib/rules/valid-jsdoc.js) to see other implications~ (*Examined and missing subfeatures added*)
 
 The "correct" code comments for `valid-jsdoc` also mention some specific behavior pertaining to these features:
 
@@ -41,7 +41,7 @@ Finally, this large rule had a number of options we ought to reimplement:
 |"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) is only able to enforce one specific set of types, rather than arbitrary remapping of preferred types; [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
 |"requireReturn"|boolean|[`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |"requireReturnType"|boolean|[`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
-|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription` is more flexible and powerful. [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription`, in allowing a custom regular expression, is more flexible and powerful (unless paragraph parsing is needed). Implemented as `jsdoc/match-description` rule in [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
 |"requireParamDescription"|boolean|[`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |"requireReturnDescription"|boolean|[`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
 |"requireParamType"|boolean|[`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
