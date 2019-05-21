@@ -6,8 +6,8 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 |--|--|
 |"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | ~[jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)~ (complete)
 |"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | ~[#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)~ (complete)
-|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107); see also tables below  (`preferType` remaining)
-|"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | ~[#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (to overcome its planned removal).~ Completed.
+|"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | ~[#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)~; see also tables below (complete)
+|"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | ~[#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (to overcome its planned removal).~ (complete)
 
 ## Equivalents for `valid-jsdoc` features
 
@@ -38,10 +38,10 @@ Finally, this large rule had a number of options we ought to reimplement:
 |Option|Accepted types|Replacement within `eslint-plugin-jsdoc` or tracking issue|
 |--|--|--|
 |"prefer"|object (item to replace keyed to replacement)|[`check-tag-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-tag-names) with [`settings.jsdoc.tagNamePreference`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-settings-alias-preference)
-|"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) is only able to enforce one specific set of types, rather than arbitrary remapping of preferred types; [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+|"preferType"|object (item to replace keyed to replacement)|[`check-types`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-types) can, in conjunction with [`settings.jsdoc.preferredTypes`](https://github.com/gajus/eslint-plugin-jsdoc#settings-to-configure-check-types-and-no-undefined-types), be used to arbitrarily remap to preferred types (or also forbid types); ~[#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)~
 |"requireReturn"|boolean|[`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns)
 |"requireReturnType"|boolean|[`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
-|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription`, in allowing a custom regular expression, is more flexible and powerful (unless paragraph parsing is needed). Implemented as `jsdoc/match-description` rule in [#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)
+|"matchDescription"|string (regular expression)|[`require-description-complete-sentence`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-description-complete-sentence) and [`newline-after-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-newline-after-description) can handle subsets of this, but `matchDescription`, in allowing a custom regular expression, is more flexible and powerful (unless paragraph parsing is needed). Implemented as `jsdoc/match-description` rule in ~[#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)~
 |"requireParamDescription"|boolean|[`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |"requireReturnDescription"|boolean|[`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
 |"requireParamType"|boolean|[`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
