@@ -17,7 +17,7 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 |2|"missing ... return type" | [`require-returns-type`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-type)
 |3|"missing ... return description" | [`require-returns-description`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-description)
 |4| Requiring `return` statement upon use of `@return(s)` tag | [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check) | Behavior not in feature summary but was referenced in documentation code comment 
-|5|"missing parameter tag: `@arg`, `@argument`, or `@param`" | [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param)
+|5|"missing parameter tag: `@arg`, `@argument`, or `@param`" | [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param) and [`require-param-name`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-name)
 |6|"missing parameter ... type" | [`require-param-type`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-type)
 |7|"missing parameter ... description" | [`require-param-description`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param-description)
 |8|"inconsistent order of parameter names in a comment compared to the function or method" | [`check-param-names`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-check-param-names)
