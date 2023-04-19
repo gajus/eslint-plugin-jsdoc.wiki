@@ -33,7 +33,7 @@ The "correct" code comments for `valid-jsdoc` also mention some specific behavio
 `@returns` | "class constructor allows missing `@returns` tag" (#1 above) | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns) (since [v4.8.1](https://github.com/gajus/eslint-plugin-jsdoc/releases/tag/v4.8.1))
 `@returns` | "`@override` tag allows missing ... `@returns` tags" (#1 above) | [`require-returns`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns) (since [v4.8.1](https://github.com/gajus/eslint-plugin-jsdoc/releases/tag/v4.8.1))
 `@returns` | "`@abstract` tag allows `@returns` tag without `return` statement" (#4 above) | Supported automatically in [`require-returns-check`](https://github.com/gajus/eslint-plugin-jsdoc#require-returns-check)
-`@param` | "`@override` tag allows missing `@param` ... tags" (#5 above) | Supported by [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param) with [`settings.jsdoc.allowOverrideWithoutParam`](https://github.com/gajus/eslint-plugin-jsdoc#allow-override-without-accompanying-param-tags)
+`@param` | "`@override` tag allows missing `@param` ... tags" (#5 above) | Supported by [`require-param`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-param) with [`settings.jsdoc.overrideReplacesDocs`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-settings-override-augments-extends-implements-ignore-without-accompanying-param-description-example-returns-throws-yields)
 
 Finally, this large rule had a number of options we have implemented now in our own code base:
 
