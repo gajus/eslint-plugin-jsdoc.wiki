@@ -4,7 +4,7 @@ ESLint has end-of-lifed their jsdoc support and are recommending eslint-plugin-j
 
 | Deprecated JSDoc component | `eslint-plugin-jsdoc` replacement or tracking issue |
 |--|--|
-|"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | ~[jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)~ (complete)
+|"Maintaining the [Doctrine](https://github.com/eslint/doctrine) JSDoc comment parser" | ~[jsdoctypeparser](https://github.com/jsdoctypeparser/jsdoctypeparser)~ -> ~[jsdoc-type-pratt-parser](https://github.com/jsdoc-type-pratt-parser/jsdoc-type-pratt-parser)~ (complete)
 |"The [require-jsdoc](https://eslint.org/docs/rules/require-jsdoc) rule" | [`require-jsdoc`](https://github.com/gajus/eslint-plugin-jsdoc#eslint-plugin-jsdoc-rules-require-jsdoc) ~[#162](https://github.com/gajus/eslint-plugin-jsdoc/issues/162)~ (complete)
 |"The [valid-jsdoc](https://eslint.org/docs/rules/valid-jsdoc) rule" | See tables below; ~[#107](https://github.com/gajus/eslint-plugin-jsdoc/issues/107)~ (complete)
 |"The [SourceCode#getJSDocComment](https://eslint.org/docs/developer-guide/working-with-rules#contextgetsourcecode) method" | ~[#189](https://github.com/gajus/eslint-plugin-jsdoc/issues/189) (to overcome its planned removal).~ (complete)
